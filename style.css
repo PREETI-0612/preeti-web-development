@@ -1,0 +1,412 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.top-bar {
+    background-color: rgb(0, 0, 1);
+    text-align: center;
+    padding: 5px;
+}
+
+.top-bar .top-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 300px;
+}
+
+.top-bar .top-link .contect-number {
+    font-size: 22px;
+}
+
+.nav-bar {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+}
+
+.nav-bar .nav-logo img {
+    max-width: 300px;
+
+}
+
+.nav-bar .navbar-items {
+    display: flex;
+    gap: 60px;
+
+}
+
+.nav-bar .navbar-items .nav-links {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 250px;
+    color: rgb(37, 32, 32);
+
+}
+ /* dropdown-section */
+
+ .nav-bar .navbar-items .nav-links .drop-down1{
+    background-color: rgb(177, 198, 237);
+    color: #040404;
+    list-style-type: none;
+ }
+.nav-bar .navbar-items .nav-links .drop-down1 li{
+
+  padding: 20px;
+    display: inline-block;
+
+}
+
+.nav-bar .navbar-items .nav-links .drop-down1 li:hover{
+ background-color: rgb(255, 255, 254);
+    color: rgb(209, 34, 34);
+}
+
+.nav-bar .navbar-items .nav-links .drop-down1{
+    display: none;
+}
+
+.nav-bar .navbar-items .nav-links .drop-down1:hover .drop-down1{
+  display:block;
+    position: absolute;
+    margin-left:-19px;
+   margin-top:24px;  
+}
+
+
+
+
+
+
+
+
+
+
+.hero-section {
+    background-image: url(./image\ train.jpg);
+    padding: 64px 100px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.overlay {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section .hero-content {
+    height: 512px;
+    width: 100%;
+    font-size: 30px;
+    color: #fff;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    padding-right: 24px;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 3;
+}
+
+.hero-section .hero-content h6 {
+    font-weight: 400;
+}
+
+.hero-section .hero-form {
+    padding: 24px;
+    background-color: #ffffff71;
+    backdrop-filter: blur(3px);
+    width: 60%;
+    border-radius: 12px;
+    z-index: 3;
+    height: max-content;
+    border: 1px solid black;
+
+}
+
+.button {
+    color: #000;
+    background-color: #fff;
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 32px;
+    border: none;
+
+}
+
+.button-2 {
+    color: #fff;
+    background-color: rgb(227, 49, 4);
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 10px;
+
+}
+
+.header-form {
+    margin-top: 24px;
+
+}
+
+.input-group {
+    margin-bottom: 12px;
+    display: flex;
+    gap: 4px;
+    flex-direction: column;
+
+}
+
+.input-group .from-control {
+    font-size: 14px;
+    color: #000;
+}
+
+.hero-section .hero-form .header-form .input-group .form-control {
+    height: 42px;
+    border-radius: 4px;
+    border: none;
+    padding: 0px 12px;
+
+}
+
+.input-group .from-control::placeholder {
+    color: #000;
+    font-family: cursive
+}
+
+.about {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about .about-contant {
+    display: flex;
+    gap: 5px;
+
+}
+
+.about .about-contant h1 {
+    font-size: 40px;
+    font-weight: 250px;
+    margin-left: 25px;
+}
+
+.about .about-contant h3 {
+
+
+    flex-direction: column;
+}
+
+.about .about-img {
+    height: 40px;
+    padding: 25px;
+
+
+}
+
+
+
+.about-section {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 38px;
+    padding: 64px 100px;
+
+
+}
+
+.about-section .about-image img {
+
+    max-width: 650px;
+    margin: 18px 16px;
+
+}
+
+
+
+
+
+.about-section .about-content h1 {
+
+    font-size: 58px;
+    font-weight: 300;
+
+
+}
+
+.about-section .about-content p {
+
+    font-size: 22px;
+    font-weight: 40px;
+    padding: 18px;
+    opacity: 0.6;
+
+}
+
+.train-bannar2 {
+    background-image: url(./train\ image3.jpeg);
+    padding: 100px 30px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 18px 90px;
+}
+
+
+.train-bannar2 .train-contant h1 {
+    margin-left: 5px;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 150px;
+}
+
+.train-bannar2 .train-contant .button-3 {
+
+    color: #000;
+    background-color: #fff;
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 30px;
+    padding: 64px 100px;
+
+}
+
+
+.contact-section .contact-content h1 {
+
+    font-size: 34px;
+    padding-bottom: 12px;
+
+
+}
+
+
+.contact-section .contact-content p {
+    font-size: 20px;
+    gap: 16px;
+    color: #797373;
+}
+
+.contact-section .details {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    border: none;
+    background-color: #e5ebec;
+    padding: 14px;
+    width: 99%;
+    border-radius: 10px;
+
+}
+
+.contact-section .details .address h1 {
+    font-size: 24px;
+    font-weight: 400px;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+
+.contact-section .details .reach h1 {
+
+    font-size: 24px;
+    font-weight: 400px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+
+.contact-section .notice {
+
+    font-size: 24px;
+    font-weight: 500px;
+    color: rgb(203, 44, 44);
+}
+
+.contact-section button {
+    border: none;
+    background-color: rgba(255, 4, 4, 0.858);
+    color: #fff;
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.footer{
+background-color: #08041a;
+width: 100%;
+
+}
+
+
+.footer .conditions {
+
+    padding-bottom: 18px;
+    border-bottom: 2px solid rgb(26, 12, 98);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 3px;
+
+}
+
+.footer .conditions a {
+
+    color: #fff;
+    text-decoration: none;
+    padding-left: 28px;
+    font-size: 18px;
+    
+}
+
+.footer .copyright{
+padding-top: 18px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 18px;
+
+}
+
+.footer .copyright a{
+
+    color: #fff;
+    text-decoration: none;   
+    
+} 
+
+
